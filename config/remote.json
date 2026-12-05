@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "ads": {
+    "provider": "auto",
+    "interstitialMinLevel": 4,
+    "interstitialMinGapSec": 150,
+    "interstitialMinLevelGap": 3,
+    "freeUndosPerLevel": 3,
+    "admob": {
+      "testMode": true
+    },
+    "adsense": {
+      "client": "ca-pub-0000000000000000",
+      "testMode": true
+    },
+    "house": [],
+    "rewardedFallback": [
+      {
+        "id": "nutwright-xpromo",
+        "countries": [],
+        "weight": 1,
+        "creative": "./ads/nutwright-promo.webp",
+        "clickUrl": "https://ergabit.github.io/nutwright-demo/",
+        "title": "Nutwright - the nuts-and-bolts puzzle"
+      }
+    ]
+  },
+  "iap": {
+    "nativeEnabled": false
+  },
+  "cloud": {
+    "playGames": false,
+    "firebase": {
+      "enabled": false
+    }
+  },
+  "analytics": {
+    "firebase": false,
+    "bufferMax": 500
+  }
+}
